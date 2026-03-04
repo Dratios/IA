@@ -1,0 +1,7 @@
+Subjects to learn :
+1/linear regression
+https://youtu.be/8Y3r7F47Xfo
+
+2/loss function 
+3/gradient descent
+4/Understanding Neural Networks
